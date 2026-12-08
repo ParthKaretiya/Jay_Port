@@ -70,7 +70,37 @@ export const siteData = {
       "While Civil Engineering focuses on RCC drafting, IS 456:2000 site quality, slump/cube testing, and MS Excel estimation, the family Diamond venture centers on 4Cs assortment, 10x loupe grading, jangad tracking, and trust-led B2B wholesale.",
     ],
     resumeUrl: "/Jay-Karetiya-Resume.pdf",
-    portraitUrl: "/images/jay-portrait.jpg",
+    portraitUrl: "/images/jay-suit.jpg",
+    portraitCards: [
+      {
+        id: "suit",
+        src: "/images/jay-suit.jpg",
+        alt: "Jay Karetiya — Formal Portrait",
+        caption: "AHMEDABAD // FORMAL",
+        objectPosition: "50% 18%",
+      },
+      {
+        id: "portrait",
+        src: "/images/jay-portrait.jpg",
+        alt: "Jay Karetiya — Studio Portrait",
+        caption: "PORTRAIT // LDCE '26",
+        objectPosition: "50% 35%",
+      },
+      {
+        id: "coastal",
+        src: "/images/jay-coastal.jpg",
+        alt: "Jay Karetiya — Coastal Portrait",
+        caption: "OUTDOORS // COASTAL",
+        objectPosition: "50% 20%",
+      },
+      {
+        id: "outdoors",
+        src: "/images/jay-outdoors.jpg",
+        alt: "Jay Karetiya — Field & Nature Portrait",
+        caption: "OUTDOORS // HILLS",
+        objectPosition: "58% 22%",
+      },
+    ],
     skills: [
       { name: "AutoCAD (2D Civil Drawings)", level: 90, category: "Civil Engineering" },
       { name: "Site Supervision & BBS", level: 88, category: "Civil Engineering" },

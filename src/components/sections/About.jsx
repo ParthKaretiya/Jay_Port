@@ -1,10 +1,11 @@
-import React, { useEffect, useRef, useState } from "react";
+import React, { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { FiCheckSquare, FiDownload } from "react-icons/fi";
 import Button from "../ui/Button";
 import Container from "../ui/Container";
 import Magnetic from "../ui/Magnetic";
+import PortraitCardDeck from "../ui/PortraitCardDeck";
 import SectionHeading from "../ui/SectionHeading";
 import { fadeUp, maskReveal, parallax, staggerChildren } from "../../utils/animations";
 import useReducedMotion from "../../hooks/useReducedMotion";
@@ -24,7 +25,6 @@ export function About() {
   const chipsWrapRef = useRef(null);
 
   const prefersReducedMotion = useReducedMotion();
-  const [imgError, setImgError] = useState(false);
 
   useEffect(() => {
     const cleanups = [];
@@ -88,60 +88,16 @@ export function About() {
     >
       <Container>
         <div className="grid items-start gap-12 lg:grid-cols-12 lg:gap-14">
-          {/* LEFT: Sticky Framed Portrait + Floating Experience Badge */}
+          {/* LEFT: Sticky Shuffling Photo Card Deck + Floating Experience Badge */}
           <div className="relative pb-6 lg:sticky lg:top-24 lg:col-span-5 lg:self-start">
             <div className="relative mx-auto max-w-md lg:max-w-none">
-              <div className="overflow-hidden rounded-sm border border-zinc-300 bg-zinc-50 p-2.5">
-                <div
-                  ref={portraitWrapRef}
-                  className="relative aspect-[4/5] w-full overflow-hidden rounded-sm bg-[#0B0E14]"
-                >
-                  {!imgError ? (
-                    <img
-                      src={siteData.about.portraitUrl}
-                      alt={`${siteData.fullName} — ${siteData.title}`}
-                      onError={() => setImgError(true)}
-                      loading="lazy"
-                      width={800}
-                      height={1000}
-                      className="h-full w-full object-cover object-[50%_42%] transition-transform duration-700 hover:scale-[1.03]"
-                    />
-                  ) : (
-                    <div className="flex h-full w-full flex-col items-center justify-between bg-gradient-to-br from-[#0F2027] via-[#1B2B34] to-[#0F171E] p-6 text-white">
-                      <div className="flex w-full items-center justify-between font-mono text-[10px] uppercase tracking-[0.16em] text-neutral-400">
-                        <span>FIG. 01 // PORTRAIT</span>
-                        <span>{siteData.monogram}</span>
-                      </div>
-
-                      <svg
-                        viewBox="0 0 200 240"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                        className="h-56 w-48 opacity-90"
-                        aria-hidden="true"
-                      >
-                        <circle cx="100" cy="76" r="34" stroke="#94A3B8" strokeWidth="1.5" strokeDasharray="4 3" />
-                        <path d="M64 70C64 46 80 32 100 32C120 32 136 46 136 70" stroke="#FF6B1A" strokeWidth="2.5" />
-                        <path d="M56 70H144" stroke="#FF6B1A" strokeWidth="2.5" />
-                        <path d="M36 210C36 160 62 132 100 132C138 132 164 160 164 210" stroke="#60A5FA" strokeWidth="1.5" />
-                      </svg>
-
-                      <div className="w-full border-t border-white/10 pt-3 text-center">
-                        <p className="font-display text-lg font-medium text-white">
-                          {siteData.fullName}
-                        </p>
-                        <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-neutral-400">
-                          {siteData.city}, {siteData.country}
-                        </p>
-                      </div>
-                    </div>
-                  )}
-                </div>
+              <div ref={portraitWrapRef}>
+                <PortraitCardDeck cards={siteData.about.portraitCards} intervalMs={2000} />
               </div>
 
               <div
                 ref={badgeRef}
-                className="absolute bottom-2 right-4 z-20 rounded-sm border border-[#0A0A0A] bg-white px-5 py-3.5 sm:-right-4"
+                className="pointer-events-none absolute bottom-12 right-2 z-50 rounded-sm border border-[#0A0A0A] bg-white px-5 py-3.5 shadow-[0_8px_24px_rgba(10,10,10,0.08)] sm:-right-3"
               >
                 <div className="font-display text-3xl font-semibold leading-none text-[#0A0A0A]">
                   1<span className="text-[#FF5A00]">+</span>1

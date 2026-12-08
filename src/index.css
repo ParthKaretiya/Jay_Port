@@ -47,7 +47,7 @@
     background-color: #FFFFFF;
     color: #0A0A0A;
     overflow-x: clip;
-    overscroll-behavior-y: none;
+    overscroll-behavior-y: auto;
     touch-action: pan-y;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;

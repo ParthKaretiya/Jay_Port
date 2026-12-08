@@ -103,9 +103,9 @@ export function BlueprintReveal() {
         scrollTrigger: {
           trigger: section,
           start: "top top",
-          end: isMobile ? "+=1400" : "+=2000",
+          end: isMobile ? "+=900" : "+=1250",
           pin: true,
-          scrub: 1.25,
+          scrub: 1.0,
           anticipatePin: 1,
           onUpdate: (self) => {
             const p = self.progress;

@@ -37,13 +37,13 @@ export function SmoothScroll({ children }) {
     }
 
     const lenis = new Lenis({
-      lerp: 0.085,
+      lerp: 0.11,
       smoothWheel: true,
       syncTouch: true,
-      syncTouchLerp: 0.09,
-      touchInertiaExponent: 1.4,
-      wheelMultiplier: 0.9,
-      touchMultiplier: 1.15,
+      syncTouchLerp: 0.06,
+      touchInertiaExponent: 2.05,
+      wheelMultiplier: 1.35,
+      touchMultiplier: 1.85,
       autoRaf: false,
     });
 

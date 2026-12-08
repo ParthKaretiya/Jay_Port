@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
+import { FiRefreshCw } from "react-icons/fi";
 import { useLocation, useNavigate } from "react-router-dom";
 import Button from "../ui/Button";
 import Container from "../ui/Container";
@@ -185,8 +186,18 @@ export function Navbar() {
               })}
             </ul>
 
-            {/* Solid Dark CTA + Mobile Toggle */}
-            <div className="flex items-center gap-3">
+            {/* Refresh + Solid Dark CTA + Mobile Toggle */}
+            <div className="flex items-center gap-2.5">
+              <button
+                type="button"
+                onClick={() => window.location.reload()}
+                aria-label="Refresh page"
+                title="Refresh page"
+                className="flex h-10 w-10 items-center justify-center rounded-sm border border-zinc-300 bg-white text-[#0A0A0A] transition-colors hover:border-[#0A0A0A] hover:text-[#FF5A00]"
+              >
+                <FiRefreshCw className="h-4 w-4" aria-hidden="true" />
+              </button>
+
               <div className="hidden sm:block">
                 <Magnetic strength={0.2}>
                   <Button

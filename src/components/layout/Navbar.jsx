@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { FiRefreshCw } from "react-icons/fi";
+import { FiArrowUpRight, FiFileText, FiRefreshCw } from "react-icons/fi";
 import { useLocation, useNavigate } from "react-router-dom";
 import Button from "../ui/Button";
 import Container from "../ui/Container";
@@ -158,7 +158,7 @@ export function Navbar() {
             </a>
 
             {/* Centered Navigation Links */}
-            <ul className="hidden items-center gap-7 lg:flex">
+            <ul className="hidden items-center gap-6 lg:flex">
               {siteData.navLinks.map((link) => {
                 const isActive = activeSection === link.href;
                 return (
@@ -184,9 +184,20 @@ export function Navbar() {
                   </li>
                 );
               })}
+              <li>
+                <a
+                  href={siteData.about.resumeUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 py-2 text-xs font-semibold text-[#0A0A0A] transition-colors duration-200 hover:text-[#FF5A00]"
+                >
+                  <span>Resume</span>
+                  <FiArrowUpRight className="h-3.5 w-3.5 text-[#FF5A00]" aria-hidden="true" />
+                </a>
+              </li>
             </ul>
 
-            {/* Refresh + Solid Dark CTA + Mobile Toggle */}
+            {/* Refresh + Tablet Resume + Solid Dark CTA + Mobile Toggle */}
             <div className="flex items-center gap-2.5">
               <button
                 type="button"
@@ -197,6 +208,19 @@ export function Navbar() {
               >
                 <FiRefreshCw className="h-4 w-4" aria-hidden="true" />
               </button>
+
+              <div className="hidden sm:block lg:hidden">
+                <Button
+                  href={siteData.about.resumeUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  variant="outline"
+                  size="sm"
+                >
+                  <FiFileText className="h-3.5 w-3.5 text-[#FF5A00]" aria-hidden="true" />
+                  <span>Resume</span>
+                </Button>
+              </div>
 
               <div className="hidden sm:block">
                 <Magnetic strength={0.2}>
@@ -286,7 +310,19 @@ export function Navbar() {
                 ))}
               </ul>
 
-              <div className="mt-8">
+              <div className="mt-8 grid grid-cols-2 gap-3">
+                <Button
+                  href={siteData.about.resumeUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => setMobileOpen(false)}
+                  variant="outline"
+                  size="lg"
+                  className="w-full"
+                >
+                  <FiFileText className="h-4 w-4 text-[#FF5A00]" aria-hidden="true" />
+                  <span>View Resume</span>
+                </Button>
                 <Button
                   href="/#contact"
                   onClick={(e) => handleNavClick(e, "#contact")}
@@ -294,7 +330,7 @@ export function Navbar() {
                   size="lg"
                   className="w-full"
                 >
-                  Schedule consultation
+                  Schedule call
                 </Button>
               </div>
             </Container>

@@ -125,34 +125,6 @@ export const siteData = {
     ogImage: "/images/og-cover.png",
     twitterHandle: "@jaykaretiya",
   },
-
-  profileFaq: [
-    {
-      question: "Who is Jay Karetiya?",
-      answer:
-        "Mr. Jay A. Karetiya (Jay Karetiya) is a 2026 B.E. Civil Engineering graduate from L.D. College of Engineering (LDCE), Ahmedabad (7.5 CPI), and a Businessman partnering separately with his father, Mr. Ashokbhai Karetiya, in their family Diamond Business across Gujarat.",
-    },
-    {
-      question: "What is Jay Karetiya's educational background?",
-      answer:
-        "He completed his B.E. in Civil Engineering (2022–2026, 7.5 CPI) at L.D. College of Engineering (LDCE), Ahmedabad, 12th Science (2020–2022, 93%) at School of Science (SOS), Rajkot, and 10th (2020, 75%) at Panchshil School, Babra, Amreli. He also attended a 3-day Disaster Management workshop at GIDM, Gandhinagar and a technical visit to Kotarpur Water Treatment Plant.",
-    },
-    {
-      question: "What Civil Engineering experience and skills does Jay Karetiya have?",
-      answer:
-        "Jay Karetiya worked as a Site Engineering Intern at Shree Riddhi Corporation (1 Jan 2026 – 5 Apr 2026), handling RCC site supervision, slump and concrete cube quality checks under IS 456:2000, AutoCAD (2D) working drawings, and MS Excel BOQ & Bar Bending Schedules (BBS). His academic work includes Zero Energy Building and Foot Over Bridge design studies.",
-    },
-    {
-      question: "What is Jay Karetiya's family Diamond Business?",
-      answer:
-        "Independently from his civil engineering career, Jay Karetiya partners with his father, Mr. Ashokbhai Karetiya, in the Karetiya family Diamond Business (1 year experience) across the Bhavnagar, Jasdan, Amreli, and Surat diamond markets—specializing in 4Cs diamond assortment, 10x loupe quality checks, jangad/memo operations, and B2B wholesale trade.",
-    },
-    {
-      question: "How can I contact Jay Karetiya or download his resume?",
-      answer:
-        "You can reach Mr. Jay Karetiya directly by phone or WhatsApp at +91 93164 85819, email jaykaretiya001@gmail.com, or download his official CV directly from https://jaykaretiya.vercel.app/Jay-Karetiya-Resume.pdf.",
-    },
-  ],
 };
 
 export default siteData;

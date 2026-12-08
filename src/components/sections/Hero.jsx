@@ -1,6 +1,6 @@
 import React, { Suspense, lazy, useEffect, useRef, useState } from "react";
 import gsap from "gsap";
-import { FiArrowRight, FiArrowUpRight } from "react-icons/fi";
+import { FiArrowRight, FiArrowUpRight, FiFileText } from "react-icons/fi";
 import Button from "../ui/Button";
 import Container from "../ui/Container";
 import Magnetic from "../ui/Magnetic";
@@ -134,6 +134,20 @@ export function Hero({ preloaderDone = true }) {
                 >
                   <span>View experience</span>
                   <FiArrowUpRight className="h-4 w-4" aria-hidden="true" />
+                </Button>
+              </Magnetic>
+
+              <Magnetic>
+                <Button
+                  href={siteData.about.resumeUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  variant="outline"
+                  size="lg"
+                  cursorText="PDF"
+                >
+                  <FiFileText className="h-4 w-4 text-[#FF5A00]" aria-hidden="true" />
+                  <span>View Resume</span>
                 </Button>
               </Magnetic>
             </div>

@@ -92,7 +92,7 @@ export function About() {
           <div className="relative pb-6 lg:sticky lg:top-24 lg:col-span-5 lg:self-start">
             <div className="relative mx-auto max-w-md lg:max-w-none">
               <div ref={portraitWrapRef}>
-                <PortraitCardDeck cards={siteData.about.portraitCards} intervalMs={2000} />
+                <PortraitCardDeck cards={siteData.about.portraitCards} intervalMs={1500} />
               </div>
 
               <div

@@ -6,7 +6,7 @@ import useReducedMotion from "../../hooks/useReducedMotion";
  * Interactive stacked photo card deck that shuffles automatically every `intervalMs`
  * and supports click or horizontal swipe/drag to cycle cards.
  */
-export function PortraitCardDeck({ cards = [], intervalMs = 2000 }) {
+export function PortraitCardDeck({ cards = [], intervalMs = 1500 }) {
   const prefersReducedMotion = useReducedMotion();
   const [order, setOrder] = useState(() => cards.map((_, i) => i));
   const [isHovered, setIsHovered] = useState(false);
@@ -126,7 +126,7 @@ export function PortraitCardDeck({ cards = [], intervalMs = 2000 }) {
           onClick={advanceCard}
           className="font-mono text-[10px] uppercase tracking-[0.14em] text-zinc-500 transition-colors hover:text-[#0A0A0A]"
         >
-          TAP / AUTO 2S →
+          TAP / AUTO 1.5S →
         </button>
       </div>
     </div>

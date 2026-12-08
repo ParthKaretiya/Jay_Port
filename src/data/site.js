@@ -80,13 +80,6 @@ export const siteData = {
         objectPosition: "50% 18%",
       },
       {
-        id: "portrait",
-        src: "/images/jay-portrait.jpg",
-        alt: "Jay Karetiya — Studio Portrait",
-        caption: "PORTRAIT // LDCE '26",
-        objectPosition: "50% 35%",
-      },
-      {
         id: "coastal",
         src: "/images/jay-coastal.jpg",
         alt: "Jay Karetiya — Coastal Portrait",

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <url>
+    <loc>https://jaykaretiya.com/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://jaykaretiya.com/images/jay-portrait.jpg</image:loc>
+      <image:title>Mr. Jay Karetiya — Civil Engineer and Diamond Business</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jaykaretiya.com/images/og-cover.png</image:loc>
+      <image:title>Jay Karetiya Portfolio Overview</image:title>
+    </image:image>
+  </url>
+</urlset>

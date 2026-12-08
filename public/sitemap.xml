@@ -4,17 +4,23 @@
   xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
 >
   <url>
-    <loc>https://jaykaretiya.com/</loc>
+    <loc>https://jaykaretiya.vercel.app/</loc>
     <lastmod>2026-12-08</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://jaykaretiya.com/images/jay-portrait.jpg</image:loc>
-      <image:title>Mr. Jay Karetiya — Civil Engineer and Diamond Business</image:title>
+      <image:loc>https://jaykaretiya.vercel.app/images/jay-portrait.jpg</image:loc>
+      <image:title>Mr. Jay Karetiya — Civil Engineer (LDCE) and Diamond Business Partner</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://jaykaretiya.com/images/og-cover.png</image:loc>
-      <image:title>Jay Karetiya Portfolio Overview</image:title>
+      <image:loc>https://jaykaretiya.vercel.app/images/og-cover.png</image:loc>
+      <image:title>Jay Karetiya Official Portfolio Overview</image:title>
     </image:image>
+  </url>
+  <url>
+    <loc>https://jaykaretiya.vercel.app/Jay-Karetiya-Resume.pdf</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>

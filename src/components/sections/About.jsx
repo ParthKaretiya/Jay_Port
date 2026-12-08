@@ -196,7 +196,7 @@ export function About() {
                   />
                 </svg>
                 <p className="mt-1 font-mono text-[10px] uppercase tracking-[0.16em] text-neutral-400">
-                  {siteData.fullName} — Principal Civil Engineer
+                  {siteData.fullName} — Civil Engineer &amp; Business Partner
                 </p>
               </div>
 

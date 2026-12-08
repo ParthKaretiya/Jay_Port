@@ -11,6 +11,7 @@ import Experience from "./components/sections/Experience";
 import Hero from "./components/sections/Hero";
 import MarqueeStrip from "./components/sections/MarqueeStrip";
 import Process from "./components/sections/Process";
+import ProfileFAQ from "./components/sections/ProfileFAQ";
 import Services from "./components/sections/Services";
 import Stats from "./components/sections/Stats";
 import Testimonials from "./components/sections/Testimonials";
@@ -32,6 +33,7 @@ function HomePage({ preloaderDone }) {
       <BlueprintReveal />
       <Experience />
       <Testimonials />
+      <ProfileFAQ />
       <Contact />
     </>
   );

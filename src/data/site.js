@@ -36,7 +36,7 @@ export const siteData = {
   whatsappNumber: "919316485819",
   whatsappMessage:
     "Hello Mr. Jay Karetiya, I would like to connect regarding Civil Engineering or Diamond Business.",
-  linkedin: "https://www.linkedin.com/in/jay-karetiya",
+  linkedin: "https://www.linkedin.com/in/jay-karetiya-89129639a/",
   address: {
     line1: "Ahmedabad (Civil) · Bhavnagar, Jasdan, Amreli & Surat (Diamonds)",
     line2: "Gujarat, India",
@@ -47,7 +47,7 @@ export const siteData = {
   },
 
   socialLinks: [
-    { name: "LinkedIn", url: "https://www.linkedin.com/in/jay-karetiya" },
+    { name: "LinkedIn", url: "https://www.linkedin.com/in/jay-karetiya-89129639a/" },
     { name: "Instagram", url: "https://www.instagram.com/jaykaretiya.civil" },
     { name: "X / Twitter", url: "https://x.com/jaykaretiya" },
     { name: "YouTube", url: "https://www.youtube.com/@jaykaretiya" },

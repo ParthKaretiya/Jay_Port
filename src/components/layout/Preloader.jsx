@@ -3,8 +3,8 @@ import gsap from "gsap";
 import useReducedMotion from "../../hooks/useReducedMotion";
 import siteData from "../../data/site";
 
-const MIN_DISPLAY_DESKTOP_MS = 2200;
-const MIN_DISPLAY_MOBILE_MS = 1400;
+const MIN_DISPLAY_DESKTOP_MS = 1200;
+const MIN_DISPLAY_MOBILE_MS = 850;
 const TOTAL_FLOORS = 12;
 
 const BOOT_PHASES = [
@@ -86,7 +86,14 @@ export function Preloader({ onComplete }) {
   }, [onComplete, prefersReducedMotion]);
 
   useEffect(() => {
-    if (prefersReducedMotion) {
+    const isCrawlerOrAutomated =
+      typeof navigator !== "undefined" &&
+      (/bot|crawl|spider|slurp|googlebot|bingbot|lighthouse|pagespeed|headless/i.test(
+        navigator.userAgent
+      ) ||
+        Boolean(navigator.webdriver));
+
+    if (prefersReducedMotion || isCrawlerOrAutomated) {
       setProgress(100);
       setIsDone(true);
       onComplete?.();

@@ -5,12 +5,21 @@
 >
   <url>
     <loc>https://jaykaretiya.vercel.app/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://jaykaretiya.vercel.app/images/jay-suit.jpg</image:loc>
-      <image:title>Mr. Jay Karetiya — Civil Engineer (LDCE) and Diamond Business Partner</image:title>
+      <image:title>Jay Karetiya — Civil Engineer (LDCE) and Diamond Business Partner</image:title>
+      <image:caption>Mr. Jay A. Karetiya formal portrait — Civil Engineer from L.D. College of Engineering Ahmedabad</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jaykaretiya.vercel.app/images/jay-coastal.jpg</image:loc>
+      <image:title>Jay Karetiya — Gujarat</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jaykaretiya.vercel.app/images/jay-outdoors.jpg</image:loc>
+      <image:title>Jay Karetiya Portrait</image:title>
     </image:image>
     <image:image>
       <image:loc>https://jaykaretiya.vercel.app/images/og-cover.png</image:loc>
@@ -19,7 +28,7 @@
   </url>
   <url>
     <loc>https://jaykaretiya.vercel.app/Jay-Karetiya-Resume.pdf</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

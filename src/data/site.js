@@ -75,21 +75,21 @@ export const siteData = {
       {
         id: "suit",
         src: "/images/jay-suit.jpg",
-        alt: "Jay Karetiya — Formal Portrait",
+        alt: "Jay Karetiya — Civil Engineer from L.D. College of Engineering (LDCE) Ahmedabad, Formal Portrait",
         caption: "AHMEDABAD // FORMAL",
         objectPosition: "50% 18%",
       },
       {
         id: "coastal",
         src: "/images/jay-coastal.jpg",
-        alt: "Jay Karetiya — Coastal Portrait",
+        alt: "Jay Karetiya — Businessman & Civil Engineer, Gujarat",
         caption: "OUTDOORS // COASTAL",
         objectPosition: "50% 20%",
       },
       {
         id: "outdoors",
         src: "/images/jay-outdoors.jpg",
-        alt: "Jay Karetiya — Field & Nature Portrait",
+        alt: "Jay Karetiya (Jay A. Karetiya) — Outdoor Portrait",
         caption: "OUTDOORS // HILLS",
         objectPosition: "58% 22%",
       },
@@ -127,9 +127,9 @@ export const siteData = {
 
   seo: {
     siteUrl: "https://jaykaretiya.vercel.app",
-    title: "Jay Karetiya | Civil Engineer (LDCE '26) & Diamond Business Partner",
+    title: "Jay Karetiya | Civil Engineer (LDCE '26) & Family Diamond Business — Gujarat",
     description:
-      "Who is Jay Karetiya? Mr. Jay A. Karetiya is a 2026 B.E. Civil Engineering graduate from L.D. College of Engineering (LDCE, Ahmedabad, 7.5 CPI), former Site Engineering Intern at Shree Riddhi Corporation, and Partner with Mr. Ashokbhai Karetiya in the family Diamond Business across Bhavnagar, Jasdan, Amreli & Surat.",
+      "Official portfolio of Jay Karetiya (Jay A. Karetiya) — B.E. Civil Engineer (LDCE Ahmedabad, 7.5 CPI, Shree Riddhi Corp) & Family Diamond Business Partner with Ashokbhai Karetiya.",
     keywords: [
       "Jay Karetiya",
       "Who is Jay Karetiya",

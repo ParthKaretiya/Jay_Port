@@ -85,6 +85,16 @@ export function Footer() {
                   </a>
                 </li>
               ))}
+              <li>
+                <a
+                  href={siteData.about.resumeUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-xs font-medium text-zinc-700 transition-colors hover:text-[#FF5A00]"
+                >
+                  Resume (PDF)
+                </a>
+              </li>
             </ul>
           </div>
 
